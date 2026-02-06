@@ -1,12 +1,56 @@
-body {
-    background-color: #0f7901; /* Sesuaikan */
-    font-family: 'Brush Script MT', 'cursive';
-} /* Sesuaikan */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
 
-.btn-custom {
-    background-color: #f7f70b; /* Sesuaikan */
-    border-radius: 20px;
+body {
+    background-color: #121212; /* Dark background */
+    color: #eeeeee;
+    font-family: 'Poppins', sans-serif;
+    padding-top: 20px;
 }
-h1 {
-  color: rgb(255, 247, 10);
+
+h1, h2, h3, .navbar-brand {
+    color: #00ff88; /* Neon Green */
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+/* Card Styling */
+.card {
+    background-color: #1e1e1e;
+    border: 1px solid #333;
+    color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #00ff88;
+}
+
+/* Button Customization */
+.btn-success {
+    background-color: #00ff88;
+    border: none;
+    color: #121212;
+    font-weight: 600;
+}
+
+.btn-success:hover {
+    background-color: #00cc6e;
+    color: #000;
+}
+
+.btn-outline-dark, .btn-secondary {
+    border-radius: 8px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #1e1e1e !important;
+    border-bottom: 2px solid #00ff88;
+}
+
+.navbar-brand, .nav-link {
+    color: #00ff88 !important;
 }

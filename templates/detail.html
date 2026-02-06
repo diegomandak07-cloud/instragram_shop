@@ -2,28 +2,27 @@
 <html lang="id">
     <head>
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     </head>
     <body>
         <div class="container mt-5">
-            <a href="/" class="btn btn-secondary mb-3">&larr; Kembali ke Home</a>
-            <div class="row">
+            <a href="/" class="btn btn-outline-secondary mb-4">&larr; Kembali ke Home</a>
+            <div class="row align-items-center">
                 <div class="col-md-6">
-                    <img src="{{url_for('static', filename=barang.gambar)}}" class="img-fluid" alt="Gambar Produk">
+                    <img src="{{url_for('static', filename=barang.gambar)}}" class="img-fluid rounded shadow" alt="Gambar Produk">
                 </div>
                 <div class="col-md-6">
-                    <h1>{{ barang.nama }}</h1> 
-                    <h3 class="text-primary">Rp {{ "{:,.0f}".format(barang.harga).replace(",", ".") }}</h3>
-                    <p>Deskripsi: Barang ini sangat bagus dan berkualitas.</p>
-
-                    <a 
-                        href='https://wa.me/{{ data_toko.no_wa }}?text=Halo Kak, saya tertarik membeli {{ barang.nama }} seharga Rp {{ "{:,.0f}".format(barang.harga).replace(",", ".") }}. Apakah stok masih ada?'
-                        class="btn btn-success btn-lg"
-                        target="_blank"
-                    >
-                        Beli via WhatsApp
-                    </a>
-
-                    <button class="btn btn-success btn-lg">Beli via WA</button>
+                    <h1 class="display-4">{{ barang.nama }}</h1> 
+                    <h3 class="text-info mb-4">Rp {{ "{:,.0f}".format(barang.harga).replace(",", ".") }}</h3>
+                    <p class="text-secondary">Deskripsi: Produk game pilihan berkualitas tinggi untuk meningkatkan pengalaman bermain Anda.</p>
+                    <hr class="border-secondary">
+                    <div class="d-flex gap-3 mt-4">
+                        <a href="/add/{{ barang.id }}" class="btn btn-success btn-lg">+ Keranjang</a>
+                        <a href='https://wa.me/{{ data_toko.no_wa }}?text=Halo Kak, saya tertarik membeli {{ barang.nama }}.'
+                           class="btn btn-outline-success btn-lg" target="_blank">
+                           Beli via WhatsApp
+                        </a>
+                    </div>
                 </div>
             </div>
         </div>
