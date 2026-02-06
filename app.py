@@ -69,11 +69,15 @@ def halaman_detail(id_barang):
 
     if barang_ketemu is None:
         return "Barang tidak ditemukan", 404
+    
+    
+    total_item = sum(item['jumlah'] for item in keranjang_biru)
 
     return render_template(
         'detail.html',
         barang=barang_ketemu,
-        data_toko=info_toko
+        data_toko=info_toko,
+        total_item=total_item
     )
     
 
