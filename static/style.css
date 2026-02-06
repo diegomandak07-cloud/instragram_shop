@@ -1,0 +1,12 @@
+body {
+    background-color: #0f7901; /* Sesuaikan */
+    font-family: 'Brush Script MT', 'cursive';
+} /* Sesuaikan */
+
+.btn-custom {
+    background-color: #f7f70b; /* Sesuaikan */
+    border-radius: 20px;
+}
+h1 {
+  color: rgb(255, 247, 10);
+}
